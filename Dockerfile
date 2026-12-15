@@ -1,4 +1,4 @@
-FROM python:3.12-slim
+FROM python:3.15-slim
 ENV PYTHONUNBUFFERED=1 PIP_NO_CACHE_DIR=1 RAG_DB_PATH=/data/rag.db
 # Install the latest security fixes for the base image's system libraries (glibc, OpenSSL, zstd, ...).
 RUN apt-get update \
