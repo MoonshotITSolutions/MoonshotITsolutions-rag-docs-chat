@@ -1,0 +1,92 @@
+[
+ {
+  "id": "p01",
+  "question": "How much holiday time does a regular staff member earn over twelve months?",
+  "doc": "leave-policy.md"
+ },
+ {
+  "id": "p02",
+  "question": "What becomes of the time off I haven't used when the year ends?",
+  "doc": "leave-policy.md"
+ },
+ {
+  "id": "p03",
+  "question": "How much time away can a new mother take after having a baby?",
+  "doc": "leave-policy.md"
+ },
+ {
+  "id": "p04",
+  "question": "Is there a ceiling on what I can spend on lunch during a business trip?",
+  "doc": "expense-policy.md"
+ },
+ {
+  "id": "p05",
+  "question": "Who has to sign off before I buy something very costly?",
+  "doc": "expense-policy.md"
+ },
+ {
+  "id": "p06",
+  "question": "What is the minimum length of a login secret?",
+  "doc": "security-handbook.md"
+ },
+ {
+  "id": "p07",
+  "question": "What should I do when my work computer goes missing?",
+  "doc": "security-handbook.md"
+ },
+ {
+  "id": "p08",
+  "question": "How fast must the engineer on duty respond to a critical outage alert?",
+  "doc": "incident-response.md"
+ },
+ {
+  "id": "p09",
+  "question": "When is the written retrospective about an outage expected?",
+  "doc": "incident-response.md"
+ },
+ {
+  "id": "p10",
+  "question": "How much money do I get each year for courses and conferences?",
+  "doc": "onboarding-guide.md"
+ },
+ {
+  "id": "p11",
+  "question": "How long is my trial period when I join?",
+  "doc": "onboarding-guide.md"
+ },
+ {
+  "id": "p12",
+  "question": "How many days a week must I show up at the workplace?",
+  "doc": "remote-work-policy.md"
+ },
+ {
+  "id": "p13",
+  "question": "What is the longest stretch I may work from overseas each year?",
+  "doc": "remote-work-policy.md"
+ },
+ {
+  "id": "p14",
+  "question": "What share of my pay does the employer put toward my retirement fund?",
+  "doc": "benefits-guide.md"
+ },
+ {
+  "id": "p15",
+  "question": "How long until my equity grants become fully mine?",
+  "doc": "benefits-guide.md"
+ },
+ {
+  "id": "p16",
+  "question": "How early do I need to reserve a plane ticket?",
+  "doc": "travel-policy.md"
+ },
+ {
+  "id": "p17",
+  "question": "When can I fly in a premium cabin?",
+  "doc": "travel-policy.md"
+ },
+ {
+  "id": "p18",
+  "question": "What small daily payment do I get when working in a foreign country?",
+  "doc": "travel-policy.md"
+ }
+]

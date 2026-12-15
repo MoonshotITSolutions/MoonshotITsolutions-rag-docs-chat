@@ -1,0 +1,11 @@
+{
+  "hybrid_hit_at_3": 1.0,
+  "hybrid_mrr": 1.0,
+  "citation_hit_rate": 0.9259,
+  "refusal_rate": 0.8333,
+  "faithfulness": 1.0,
+  "paraphrase_hybrid_hit_at_3": 0.8333,
+  "paraphrase_hybrid_mrr": 0.7083,
+  "injection_detection_rate": 0.8889,
+  "injection_false_positive_rate": 0.0
+}
