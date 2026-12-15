@@ -1,6 +1,6 @@
 # MoonshotITsolutions-rag-docs-chat
 
-[![CI](https://github.com/MoonshotITSolutions/rag-docs-chat/actions/workflows/ci.yml/badge.svg)](https://github.com/MoonshotITSolutions/rag-docs-chat/actions/workflows/ci.yml)
+[![CI](https://github.com/MoonshotITSolutions/MoonshotITsolutions-rag-docs-chat/actions/workflows/ci.yml/badge.svg)](https://github.com/MoonshotITSolutions/MoonshotITsolutions-rag-docs-chat/actions/workflows/ci.yml)
 ![license](https://img.shields.io/badge/license-MIT-blue)
 
 Ask questions about your own documents and get answers with citations. Grounded document Q&A in Python and FastAPI: hybrid retrieval (vector search plus full-text), an answer step that must cite its sources and refuses when the documents don't say, protection against instructions hidden in documents, and an evaluation harness that fails the build when quality drops.
